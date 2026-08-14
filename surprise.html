@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Final Surprise 🎁</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="surprise-page">
+
+    <canvas id="fireworksCanvas"></canvas>
+
+    <button
+        class="theme-button"
+        onclick="toggleTheme()"
+    >
+        🌙
+    </button>
+
+
+    <div class="surprise-container">
+
+        <h1>
+            ❤️ FINAL SURPRISE ❤️
+        </h1>
+
+
+        <img
+            src="images/photo2.jpg"
+            class="surprise-photo"
+        >
+
+
+        <!-- TYPING MESSAGE -->
+
+        <div class="message-box">
+
+            <h2>
+                💌 A Special Message
+            </h2>
+
+            <p id="typingMessage"></p>
+
+        </div>
+
+
+        <!-- GIFT -->
+
+        <div class="gift-section">
+
+            <h2>
+                🎁 Open Your Gift
+            </h2>
+
+            <div
+                class="gift"
+                id="gift"
+                onclick="openGift()"
+            >
+                🎁
+            </div>
+
+            <p id="giftMessage"></p>
+
+        </div>
+
+
+        <!-- MAKE A WISH -->
+
+        <div class="wish-section">
+
+            <h2>
+                🕯️ Make a Wish
+            </h2>
+
+            <div class="wish-candle">
+                🕯️
+            </div>
+
+            <button onclick="makeWish()">
+                ✨ MAKE A WISH ✨
+            </button>
+
+            <p id="wishMessage"></p>
+
+        </div>
+
+
+        <!-- FIREWORKS -->
+
+        <button
+            onclick="startFireworks()"
+            class="firework-button"
+        >
+            🎆 LAUNCH FIREWORKS
+        </button>
+
+
+        <h2
+            id="finalMessage"
+            class="final-message"
+        >
+            🎉 HAPPY BIRTHDAY KAVYA! 🎉
+        </h2>
+
+
+        <button
+            onclick="location.href='index.html'"
+            class="main-button"
+        >
+            🔄 START AGAIN
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

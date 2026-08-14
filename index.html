@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home">
+
+    <div id="heartContainer"></div>
+
+    <button class="theme-button" onclick="toggleTheme()">🌙</button>
+
+    <div class="login-container">
+
+        <h1 class="main-title">
+            🎂 A Special Birthday Surprise 🎂
+        </h1>
+
+        <div class="login-card">
+
+            <img
+                src="images/photo1.jpg"
+                class="profile-photo"
+                alt="Birthday Person"
+            >
+
+            <h2>❤️ Someone Special ❤️</h2>
+
+            <p>
+                This surprise is specially made for you!
+            </p>
+
+            <label>
+                🔐 Enter Your Date of Birth
+            </label>
+
+            <input
+                type="date"
+                id="dob"
+            >
+
+            <button onclick="checkDOB()" class="main-button">
+                🔓 UNLOCK SURPRISE
+            </button>
+
+            <p id="error"></p>
+
+            <p class="hint">
+                💡 Hint: Your birthday is the key!
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

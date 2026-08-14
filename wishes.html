@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Happy Birthday 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="birthday">
+
+    <div id="confettiContainer"></div>
+    <div id="balloonContainer"></div>
+
+    <button class="theme-button" onclick="toggleTheme()">🌙</button>
+
+    <!-- MUSIC PLAYER -->
+
+    <div class="music-player">
+
+        <h3>🎵 Birthday Song</h3>
+
+        <audio id="birthdayMusic">
+
+            <source
+                src="images/music/birthday.mp3"
+                type="audio/mpeg"
+            >
+
+            Your browser does not support audio.
+
+        </audio>
+
+        <div class="music-buttons">
+
+            <button onclick="playMusic()">▶️</button>
+
+            <button onclick="pauseMusic()">⏸️</button>
+
+            <button onclick="stopMusic()">⏹️</button>
+
+        </div>
+
+        <div class="progress-row">
+
+            <span id="currentTime">
+                0:00
+            </span>
+
+            <input
+                type="range"
+                id="progress"
+                min="0"
+                max="100"
+                value="0"
+            >
+
+            <span id="duration">
+                0:00
+            </span>
+
+        </div>
+
+        <div class="volume-row">
+
+            🔊
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.7"
+            >
+
+        </div>
+
+    </div>
+
+
+    <!-- COUNTDOWN -->
+
+    <div class="countdown-box">
+
+        <h3>🎂 Birthday Countdown</h3>
+
+        <div id="countdown">
+            Loading...
+        </div>
+
+    </div>
+
+
+    <div class="birthday-container">
+
+        <h1 class="birthday-title">
+            🎉 HAPPY BIRTHDAY 🎉
+        </h1>
+
+        <div class="balloon-text">
+            🎈 🎈 🎈 🎈 🎈
+        </div>
+
+        <img
+            src="images/photo1.jpg"
+            class="birthday-photo"
+            alt="Birthday Photo"
+        >
+
+        <h2 class="name">
+            ❤️ KAVYA ❤️
+        </h2>
+
+
+        <!-- CAKE -->
+
+        <div class="cake-area">
+
+            <div class="candles">
+
+                <span class="candle" id="candle1">🕯️</span>
+                <span class="candle" id="candle2">🕯️</span>
+                <span class="candle" id="candle3">🕯️</span>
+
+            </div>
+
+            <div class="cake">
+                🎂
+            </div>
+
+            <button onclick="blowCandles()">
+                🕯️ BLOW CANDLES
+            </button>
+
+            <p id="candleMessage"></p>
+
+        </div>
+
+
+        <p class="wish-title">
+            🥳 Wishing You a Very Happy Birthday! 🥳
+        </p>
+
+        <p class="message">
+            May your life always be filled with happiness,
+            success, love, laughter and beautiful memories. ❤️
+        </p>
+
+        <button
+            onclick="location.href='memories.html'"
+            class="main-button"
+        >
+            📸 SEE MEMORIES
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
