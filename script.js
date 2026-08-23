@@ -5,12 +5,12 @@
 
 /* CHANGE DOB HERE */
 
-const correctDOB = "2005-08-28";
+const correctDOB = "2006-08-24";
 
 
 /* CHANGE BIRTHDAY DATE HERE */
 
-const birthdayDate = "August 28, 2026 00:00:00";
+const birthdayDate = "August 24, 2026 00:00:00";
 
 
 /* =====================================================
